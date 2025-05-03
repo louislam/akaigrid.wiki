@@ -1,1 +1,1 @@
-Welcome to the akaigrid wiki!
+Welcome to the AkaiGrid wiki!
